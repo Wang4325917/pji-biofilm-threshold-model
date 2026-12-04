@@ -1,0 +1,4 @@
+program,n_genes,mean_log2FC_14D_vs_3D,genes,p_vs_all_genes
+early inflammation,9,0.7990103009494437,S100a8:+0.30; S100a9:+0.27; Il1b:+2.07; Cxcl1:+1.49; Cxcl2:+2.89; Mpo:-0.18; Elane:-0.18; Ngp:+0.17; Lcn2:+0.36,0.003945814306493385
+hypoxia / glycolysis,8,0.44841442619766486,Hif1a:+0.66; Vegfa:+0.65; Ldha:+0.28; Slc2a1:+0.81; Pdk1:-0.17; Hk2:+0.33; Bnip3:+0.72; Pgk1:+0.30,0.00026697181540832145
+bone resorption,5,0.7537833094282055,Acp5:+0.92; Ctsk:+1.19; Mmp9:+0.69; Nfatc1:+0.39; Tnfrsf11a:+0.57,0.00010027828083654379

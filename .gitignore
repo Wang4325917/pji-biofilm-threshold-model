@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/*
+!data/README.md
+results/**/*.h5ad
+*.h5ad
+.DS_Store
+Thumbs.db

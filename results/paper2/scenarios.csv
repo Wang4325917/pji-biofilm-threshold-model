@@ -1,0 +1,51 @@
+scenario,R_um,t99_h,residual,failed
+S0 standard vancomycin,5,22.25,0.009701341449079784,False
+S0 standard vancomycin,25,22.25,0.0096777297442804,False
+S0 standard vancomycin,50,22.25,0.009600532860582905,False
+S0 standard vancomycin,75,22.0,0.00996994336081765,False
+S0 standard vancomycin,100,22.0,0.009717953810832574,False
+S0 standard vancomycin,125,21.75,0.009759170676658628,False
+S0 standard vancomycin,150,44.75,0.009934214941388537,False
+S0 standard vancomycin,200,62.5,0.009918817995936269,False
+S0 standard vancomycin,300,71.5,0.009919476136266798,False
+S0 standard vancomycin,400,75.25,0.009907998385858994,False
+S1 high-dose vancomycin,5,13.0,0.009699770834273657,False
+S1 high-dose vancomycin,25,13.0,0.009684991059119404,False
+S1 high-dose vancomycin,50,13.0,0.009636512210430794,False
+S1 high-dose vancomycin,75,13.0,0.009546517957787135,False
+S1 high-dose vancomycin,100,13.0,0.009393297420216934,False
+S1 high-dose vancomycin,125,12.75,0.00997590212154953,False
+S1 high-dose vancomycin,150,35.0,0.009963051760709761,False
+S1 high-dose vancomycin,200,50.0,0.009969264101578106,False
+S1 high-dose vancomycin,300,58.0,0.009862264376032524,False
+S1 high-dose vancomycin,400,60.5,0.009939780753966601,False
+S2 hyperbaric oxygen,5,23.5,0.009774667489351649,False
+S2 hyperbaric oxygen,25,23.5,0.009768098380634816,False
+S2 hyperbaric oxygen,50,23.5,0.009747052301456368,False
+S2 hyperbaric oxygen,75,23.5,0.009710073716202024,False
+S2 hyperbaric oxygen,100,23.5,0.009653629554762679,False
+S2 hyperbaric oxygen,125,23.5,0.009570777059994116,False
+S2 hyperbaric oxygen,150,23.25,0.009928377483976007,False
+S2 hyperbaric oxygen,200,36.75,0.009953191623516293,False
+S2 hyperbaric oxygen,300,65.0,0.009903588002875592,False
+S2 hyperbaric oxygen,400,71.0,0.009980632744055402,False
+S3 immune restoration,5,6.5,0.008535108745808088,False
+S3 immune restoration,25,6.5,0.008532033241517483,False
+S3 immune restoration,50,6.5,0.008521923967188065,False
+S3 immune restoration,75,6.5,0.008503073006598789,False
+S3 immune restoration,100,6.5,0.008470749904398457,False
+S3 immune restoration,125,6.5,0.008410847726956524,False
+S3 immune restoration,150,35.75,0.009861226920159326,False
+S3 immune restoration,200,53.25,0.009888822439803146,False
+S3 immune restoration,300,62.5,0.00991585210799059,False
+S3 immune restoration,400,65.75,0.009947970172477836,False
+S4 S2 + S3,5,6.5,0.008898333847095126,False
+S4 S2 + S3,25,6.5,0.008897476892187797,False
+S4 S2 + S3,50,6.5,0.008894730684112699,False
+S4 S2 + S3,75,6.5,0.008889903466711632,False
+S4 S2 + S3,100,6.5,0.008882532954344447,False
+S4 S2 + S3,125,6.5,0.008871721687905043,False
+S4 S2 + S3,150,6.5,0.00885556009322494,False
+S4 S2 + S3,200,25.0,0.009993548626947403,False
+S4 S2 + S3,300,54.75,0.009943706842378977,False
+S4 S2 + S3,400,61.5,0.00998597234808743,False
